@@ -921,7 +921,7 @@ __metadata:
     "@pixel-brewery/mosaik-icons": "npm:0.1.213"
     "@pixel-brewery/mosaik-themes": "npm:0.1.213"
     "@pixel-brewery/synapse-auth": "npm:0.0.16"
-    "@pixel-brewery/synapse-core": "npm:0.0.25"
+    "@pixel-brewery/synapse-core": "npm:0.0.26"
     "@pixel-brewery/synapse-provider-claude": "npm:0.0.16"
     "@pixel-brewery/synapse-provider-codex": "npm:0.0.16"
     "@pixel-brewery/synapse-provider-opencode": "npm:0.0.16"
@@ -1119,10 +1119,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pixel-brewery/synapse-core@npm:0.0.25":
-  version: 0.0.25
-  resolution: "@pixel-brewery/synapse-core@npm:0.0.25::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fsynapse-core%2F0.0.25%2F1a6fcfd9eb795df845986086ee7decf1a39ef0a1"
-  checksum: 10c0/e53478c52806f9e8303cfbf5c90a15c9f6b43ea3269883336f683653fd87b46ca2b7f9bd1782752b96c0ecf370e5e425ca27143104321b8fb71af2bb6b567ed6
+"@pixel-brewery/synapse-core@npm:0.0.26":
+  version: 0.0.26
+  resolution: "@pixel-brewery/synapse-core@npm:0.0.26::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fsynapse-core%2F0.0.26%2F827328563e95e403204928709d04264d55932347"
+  checksum: 10c0/3aa3f1a49cfb566b45be571687180332b8937ffe80bbebbd625dc13125478ca997656ee0d7dccc107bbb90f9da4cf7b52b63292a8661957687ae1c6299adcfcd
   languageName: node
   linkType: hard
 
