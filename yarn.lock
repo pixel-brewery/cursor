@@ -18,15 +18,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/openai-compatible@npm:3.0.99":
-  version: 3.0.99
-  resolution: "@ai-sdk/openai-compatible@npm:3.0.99"
+"@ai-sdk/openai-compatible@npm:3.0.104":
+  version: 3.0.104
+  resolution: "@ai-sdk/openai-compatible@npm:3.0.104"
   dependencies:
     "@ai-sdk/provider": "npm:4.0.40"
-    "@ai-sdk/provider-utils": "npm:5.0.88"
+    "@ai-sdk/provider-utils": "npm:5.0.91"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/b599b18114b4e52bac0c7c9c1bbf793cd71f71f04f55571899e520e5772efd0c7b03bf3ac09eb17ff29e5e2b339b08e512c97c616f489d3babab2ef19a77d580
+  checksum: 10c0/c19d4c13c781c7d5aea8301bcd000c8a9e836d5d4d1598c4ea79222552fcfe7e3234a6fbf20c06ca6bde9115bada8cf28f91592c72f62bf61b7f116633fecd70
   languageName: node
   linkType: hard
 
@@ -44,9 +44,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/provider-utils@npm:5.0.88":
-  version: 5.0.88
-  resolution: "@ai-sdk/provider-utils@npm:5.0.88"
+"@ai-sdk/provider-utils@npm:5.0.91":
+  version: 5.0.91
+  resolution: "@ai-sdk/provider-utils@npm:5.0.91"
   dependencies:
     "@ai-sdk/provider": "npm:4.0.40"
     "@standard-schema/spec": "npm:^1.1.0"
@@ -54,7 +54,7 @@ __metadata:
     eventsource-parser: "npm:^3.1.1"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/2cc8e10dfb770ee6b6349cfefe00e28541f0b04aa6b6c52e809e75bd9358cf115cd9c5ab599b5605e57e92a005ed80c44a8e5a83522c6959e67ec2672a2cc2cf
+  checksum: 10c0/b6e6274d8cde1e070aa6678bf966fd0e7e6e22cf9201d221efe5cdc25d4efb875ac9ad4c4a9f37da5b449e760d8f893ce4b119d82a86fe262cd601e508b60cd9
   languageName: node
   linkType: hard
 
@@ -917,7 +917,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/cursor-reference@workspace:apps/reference"
   dependencies:
-    "@ai-sdk/openai-compatible": "npm:3.0.99"
+    "@ai-sdk/openai-compatible": "npm:3.0.104"
     "@floating-ui/dom": "npm:1.8.0"
     "@fontsource-variable/inter": "npm:5.3.0"
     "@lit-labs/virtualizer": "npm:2.1.1"
