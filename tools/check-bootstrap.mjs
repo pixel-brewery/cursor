@@ -4,7 +4,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const skillCommit = '5ffad4f9f15c2034235c24d50da7df32ecc2fb3d';
+const skillCommit = 'd739e8b7f118ed376bef032d2481d60c0a3c8c4b';
 const excludedSkillDirectories = new Set(['.git', '__pycache__', '__pypackages__']);
 
 function requireCondition(condition, message) {
