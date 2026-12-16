@@ -3,18 +3,18 @@
   "skills": {
     "architect": {
       "source": "pixel-brewery/skills",
-      "ref": "5ffad4f9f15c2034235c24d50da7df32ecc2fb3d",
+      "ref": "d739e8b7f118ed376bef032d2481d60c0a3c8c4b",
       "sourceType": "github",
       "skillPath": "skills/architect/SKILL.md",
-      "computedHash": "eaf16bfbd646eede90cf23742ede8b5f924565f432cc0944b149a589a8c02dcb",
+      "computedHash": "6b1c5f18ff64468dea03c15c089253e404059b07d5bc6e848cf46803ce453713",
       "installMode": "copy"
     },
     "designer": {
       "source": "pixel-brewery/skills",
-      "ref": "5ffad4f9f15c2034235c24d50da7df32ecc2fb3d",
+      "ref": "d739e8b7f118ed376bef032d2481d60c0a3c8c4b",
       "sourceType": "github",
       "skillPath": "skills/designer/SKILL.md",
-      "computedHash": "e5e60511da013eb374b040538d8e62256a47525c779dce996c8474c903ce9e90",
+      "computedHash": "e2ef839892370b4902fe7c32d9f2520ec07d335b39bfd71fb197b4e364ac3355",
       "installMode": "copy"
     }
   }
