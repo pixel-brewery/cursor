@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-dialog',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'appearance',
         'attention',
@@ -45,6 +46,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'width',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeAttempted',
@@ -75,6 +77,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'play',
         'requestAttention',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
     ],
     events: [
         'changed',

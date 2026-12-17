@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-popup',
     properties: [
         'anchorElement',
+        'animationPropertyPrefix',
         'animationTarget',
         'appearance',
         'attention',
@@ -62,6 +63,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     ],
     readOnlyProperties: [
         'anchorElement',
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeAttempted',
@@ -92,6 +94,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'play',
         'requestAttention',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'toggle',
     ],
     events: [

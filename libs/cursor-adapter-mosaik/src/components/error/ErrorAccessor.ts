@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-error',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -29,6 +30,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'themeName',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -45,6 +47,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'onExitAnimation',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
     ],
     events: ['changed', 'connected', 'disconnected'],
 })

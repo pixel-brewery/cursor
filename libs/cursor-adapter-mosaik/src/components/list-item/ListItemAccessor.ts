@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-list-item',
     properties: [
+        '[ITEM_VALUE]',
         'changed',
         'connected',
         'controlValue',
@@ -30,7 +31,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'isChecked',
         'isFocused',
         'isSelected',
-        'key',
+        'itemKey',
         'lang',
         'parent',
         'pinned',
@@ -41,6 +42,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'variant',
     ],
     readOnlyProperties: [
+        '[ITEM_VALUE]',
         'changed',
         'connected',
         'controlValue',

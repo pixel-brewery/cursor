@@ -23,6 +23,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'dir',
         'disconnected',
         'duration',
+        'hasEndpoints',
+        'interaction',
         'lang',
         'mode',
         'motionState',
@@ -35,6 +37,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'target',
         'targetSide',
         'themeName',
+        'trail',
         'travel',
     ],
     readOnlyProperties: [

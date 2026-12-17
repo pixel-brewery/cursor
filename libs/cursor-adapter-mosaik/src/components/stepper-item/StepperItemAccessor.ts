@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-stepper-item',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -42,6 +43,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'value',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -69,6 +71,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'onSlotChanges',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'select',
     ],
     events: ['changed', 'connected', 'deselected', 'disconnected', 'selected'],

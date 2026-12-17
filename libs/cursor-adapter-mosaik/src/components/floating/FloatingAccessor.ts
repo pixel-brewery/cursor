@@ -18,6 +18,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'active',
         'activeChanged',
         'anchor',
+        'animationPropertyPrefix',
         'animationTarget',
         'arrow',
         'arrowPadding',
@@ -59,6 +60,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     ],
     readOnlyProperties: [
         'activeChanged',
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -79,6 +81,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'play',
         'reposition',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
     ],
     events: ['activeChanged', 'changed', 'connected', 'disconnected', 'repositioned'],
 })

@@ -23,6 +23,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'lang',
         'mode',
         'motionState',
+        'shine',
         'themeName',
         'variant',
     ],

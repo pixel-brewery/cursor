@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-region',
     properties: [
         'active',
+        'activeChanged',
         'changed',
         'connected',
         'controlValue',
@@ -24,7 +25,13 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'lang',
         'themeName',
     ],
-    readOnlyProperties: ['changed', 'connected', 'controlValue', 'disconnected'],
+    readOnlyProperties: [
+        'activeChanged',
+        'changed',
+        'connected',
+        'controlValue',
+        'disconnected',
+    ],
     methods: [
         'activate',
         'addEventListener',

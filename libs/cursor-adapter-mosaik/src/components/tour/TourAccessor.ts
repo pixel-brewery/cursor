@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-tour',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'attention',
         'behaviors',
@@ -63,6 +64,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'tourStepChanged',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeAttempted',
@@ -100,6 +102,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'previous',
         'requestAttention',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'resumeAutoAdvance',
         'setStepDuration',
         'showStep',

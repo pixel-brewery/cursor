@@ -20,6 +20,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'controlValue',
         'dir',
         'disconnected',
+        'intl',
         'isAtScrollBottom',
         'isAtScrollEnd',
         'isAtScrollStart',

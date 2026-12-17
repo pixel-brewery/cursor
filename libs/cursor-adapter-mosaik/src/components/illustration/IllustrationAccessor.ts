@@ -23,6 +23,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'dir',
         'disconnected',
         'frameless',
+        'grain',
+        'interaction',
         'interactive',
         'isometric',
         'label',
@@ -54,6 +56,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'on',
         'onSlotChanges',
         'requestUpdate',
+        'ripple',
     ],
     events: ['changed', 'connected', 'disconnected'],
 })

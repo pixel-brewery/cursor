@@ -15,12 +15,14 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-card-stack',
     properties: [
+        'axis',
         'cards',
         'changed',
         'connected',
         'controlValue',
         'dir',
         'disconnected',
+        'effect',
         'index',
         'interval',
         'intl',

@@ -26,6 +26,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'hasBadge',
         'horizontalContentAlignment',
         'icon',
+        'intl',
         'lang',
         'orientation',
         'presence',

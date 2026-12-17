@@ -27,6 +27,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'elapsedTime',
         'intl',
         'lang',
+        'level',
         'maxDurationTime',
         'objectUrl',
         'recCancel',

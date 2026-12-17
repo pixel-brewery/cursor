@@ -29,7 +29,15 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'themeName',
     ],
     readOnlyProperties: ['changed', 'connected', 'controlValue', 'disconnected'],
-    methods: ['addEventListener', 'adoptStyle', 'emit', 'off', 'on', 'requestUpdate'],
+    methods: [
+        'addEventListener',
+        'adoptStyle',
+        'emit',
+        'off',
+        'on',
+        'requestUpdate',
+        'scrollToIndex',
+    ],
     events: ['changed', 'connected', 'disconnected'],
 })
 export class VirtualizeAccessor extends ElementAccessor {}

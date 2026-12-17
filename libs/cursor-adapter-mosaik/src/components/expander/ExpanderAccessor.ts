@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-expander',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'appearance',
         'caretPosition',
@@ -38,6 +39,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'variant',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -50,10 +52,13 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'collapse',
         'emit',
         'expand',
+        'focus',
         'off',
         'on',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'toggle',
     ],
     events: [

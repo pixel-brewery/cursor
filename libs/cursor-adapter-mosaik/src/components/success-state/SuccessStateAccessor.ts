@@ -15,6 +15,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-success-state',
     properties: [
+        'alignment',
+        'celebrate',
         'changed',
         'connected',
         'content',

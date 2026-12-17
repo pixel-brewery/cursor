@@ -24,6 +24,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'detail',
         'dir',
         'disconnected',
+        'hasContent',
         'label',
         'lang',
         'movable',
@@ -38,6 +39,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'connected',
         'controlValue',
         'disconnected',
+        'hasContent',
     ],
     methods: [
         'addEventListener',

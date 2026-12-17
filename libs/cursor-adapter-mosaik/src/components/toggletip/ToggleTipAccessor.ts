@@ -26,6 +26,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'height',
         'hideDelay',
         'horizontalOffset',
+        'intl',
         'isOpen',
         'lang',
         'placement',

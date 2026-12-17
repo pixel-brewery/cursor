@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-table-body-row',
     properties: [
+        '[ITEM_VALUE]',
         'changed',
         'childrenLoading',
         'connected',
@@ -27,11 +28,11 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'expanded',
         'intl',
         'isSelected',
-        'key',
         'lang',
         'level',
         'pinned',
         'position',
+        'rowKey',
         'rowNumber',
         'selected',
         'selectionIndeterminate',
@@ -40,6 +41,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'visibleColumnCount',
     ],
     readOnlyProperties: [
+        '[ITEM_VALUE]',
         'changed',
         'connected',
         'controlValue',

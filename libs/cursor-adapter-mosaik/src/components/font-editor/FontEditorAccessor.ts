@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-font-editor',
     properties: [
+        'changeEffect',
         'changed',
         'collections',
         'connected',

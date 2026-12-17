@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-tab-strip-item',
     properties: [
+        'changeEffect',
         'changed',
         'connected',
         'controlValue',

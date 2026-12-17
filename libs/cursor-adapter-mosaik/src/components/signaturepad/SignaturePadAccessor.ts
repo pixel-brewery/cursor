@@ -68,6 +68,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'checkValidity',
         'clear',
         'emit',
+        'focus',
         'fromData',
         'fromDataURL',
         'off',

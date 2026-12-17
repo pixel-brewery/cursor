@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-toast',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'appearance',
         'attention',
@@ -48,6 +49,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'variant',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeAttempted',
@@ -68,6 +70,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'play',
         'requestAttention',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
     ],
     events: [
         'changed',

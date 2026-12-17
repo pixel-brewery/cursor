@@ -112,6 +112,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'emit',
         'expandAll',
         'expandSiblings',
+        'focus',
         'focusItem',
         'getSlotAssignments',
         'getSlotAssignmentsOf',

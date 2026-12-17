@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-segment-item',
     properties: [
         'appearance',
+        'changeEffect',
         'changed',
         'checked',
         'connected',

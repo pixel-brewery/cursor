@@ -25,6 +25,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disconnected',
         'fit',
         'hasItems',
+        'intl',
         'isFirstStep',
         'isLastStep',
         'items',

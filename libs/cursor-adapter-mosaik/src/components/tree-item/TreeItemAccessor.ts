@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-tree-item',
     properties: [
+        '[ITEM_VALUE]',
         'changed',
         'childItems',
         'connected',
@@ -33,8 +34,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'isIndeterminate',
         'isLazy',
         'isSelected',
+        'itemKey',
         'items',
-        'key',
         'lang',
         'parent',
         'selected',
@@ -44,6 +45,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'variant',
     ],
     readOnlyProperties: [
+        '[ITEM_VALUE]',
         'changed',
         'childItems',
         'connected',

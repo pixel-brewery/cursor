@@ -30,6 +30,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'lang',
         'metadata',
         'resourceId',
+        'slots',
         'title',
         'workingHours',
     ],

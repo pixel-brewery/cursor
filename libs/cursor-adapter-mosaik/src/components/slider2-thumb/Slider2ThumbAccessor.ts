@@ -29,6 +29,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'step',
         'themeName',
         'value',
+        'valueText',
         'variant',
     ],
     readOnlyProperties: [

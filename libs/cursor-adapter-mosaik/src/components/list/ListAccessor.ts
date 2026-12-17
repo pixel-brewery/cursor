@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-list',
     properties: [
         'alternating',
+        'animateChanges',
         'changed',
         'connected',
         'controlValue',
@@ -113,6 +114,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'changePageSize',
         'deselect',
         'emit',
+        'focus',
         'getScrollableElement',
         'getSlotAssignments',
         'getSlotAssignmentsOf',

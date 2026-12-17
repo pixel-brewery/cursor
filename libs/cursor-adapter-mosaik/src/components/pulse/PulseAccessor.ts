@@ -26,6 +26,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'filled',
         'lang',
         'motionState',
+        'once',
         'themeName',
         'variant',
     ],
@@ -36,7 +37,15 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disconnected',
         'motionState',
     ],
-    methods: ['addEventListener', 'adoptStyle', 'emit', 'off', 'on', 'requestUpdate'],
+    methods: [
+        'addEventListener',
+        'adoptStyle',
+        'emit',
+        'off',
+        'on',
+        'ping',
+        'requestUpdate',
+    ],
     events: ['changed', 'connected', 'disconnected'],
 })
 export class PulseAccessor extends ElementAccessor {}

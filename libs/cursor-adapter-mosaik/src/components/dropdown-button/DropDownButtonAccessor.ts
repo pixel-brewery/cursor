@@ -47,6 +47,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'ripple',
         'size',
         'themeName',
+        'trigger',
         'type',
         'value',
         'variant',

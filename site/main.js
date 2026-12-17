@@ -1,9 +1,9 @@
 import 'reflect-metadata';
-import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/dist/Theming/ThemeService';
-import '@pixel-brewery/mosaik-elements-foundation/dist/Controls/Components/Buttons/Anchor/AnchorElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/Controls/Components/Buttons/Button/ButtonElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/Controls/Components/Media/Image/ImageElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/Controls/Components/Grouping/Card/CardElement';
+import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/components/theming';
+import '@pixel-brewery/mosaik-elements-foundation/components/anchor';
+import '@pixel-brewery/mosaik-elements-foundation/components/button';
+import '@pixel-brewery/mosaik-elements-foundation/components/image';
+import '@pixel-brewery/mosaik-elements-foundation/components/card';
 import { SohoTheme } from '@pixel-brewery/mosaik-themes';
 
 const soho = SohoTheme.SOHO_THEME;

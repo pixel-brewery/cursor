@@ -48,6 +48,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'showHeader',
         'themeName',
         'variant',
+        'virtualized',
     ],
     readOnlyProperties: [
         'changed',

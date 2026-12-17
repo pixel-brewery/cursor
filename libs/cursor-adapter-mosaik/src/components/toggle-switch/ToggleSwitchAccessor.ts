@@ -33,6 +33,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'labelPosition',
         'lang',
         'name',
+        'readonly',
         'required',
         'showStateLabels',
         'themeName',

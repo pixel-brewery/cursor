@@ -15,7 +15,9 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-text-effect',
     properties: [
+        'annotation',
         'changed',
+        'charset',
         'connected',
         'controlValue',
         'dir',
@@ -29,10 +31,13 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'mediaSource',
         'motionState',
         'poster',
+        'replay',
         'reverse',
+        'split',
         'text',
         'themeName',
         'variant',
+        'wordIndex',
         'words',
     ],
     readOnlyProperties: [
