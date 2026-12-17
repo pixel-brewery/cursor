@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-data-list',
     properties: [
         'alternating',
+        'animateChanges',
         'changed',
         'connected',
         'controlValue',

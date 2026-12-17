@@ -22,6 +22,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'dir',
         'disconnected',
         'interactionMode',
+        'intl',
         'isNavigating',
         'isPanning',
         'lang',

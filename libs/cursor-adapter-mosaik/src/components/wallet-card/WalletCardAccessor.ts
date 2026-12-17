@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-wallet-card',
     properties: [
+        'appearance',
         'changed',
         'connected',
         'controlValue',
@@ -39,6 +40,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'title',
         'validity',
         'validityLabel',
+        'variant',
     ],
     readOnlyProperties: ['changed', 'connected', 'controlValue', 'disconnected'],
     methods: [

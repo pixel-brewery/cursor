@@ -23,6 +23,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disabled',
         'disconnected',
         'fit',
+        'intl',
         'isDragging',
         'label',
         'lang',

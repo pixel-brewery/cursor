@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-chip',
     properties: [
         'appearance',
+        'changeEffect',
         'changed',
         'checked',
         'closeable',
@@ -26,6 +27,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disabled',
         'disconnected',
         'icon',
+        'intl',
         'isCheckable',
         'isChecked',
         'isFocused',
@@ -56,6 +58,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'check',
         'close',
         'emit',
+        'focus',
         'getSlotAssignments',
         'getSlotAssignmentsOf',
         'getSlotContent',

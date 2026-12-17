@@ -48,6 +48,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'adoptStyle',
         'dismiss',
         'emit',
+        'focus',
         'off',
         'on',
         'requestUpdate',

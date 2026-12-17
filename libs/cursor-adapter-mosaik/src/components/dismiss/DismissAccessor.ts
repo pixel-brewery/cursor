@@ -22,6 +22,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'dir',
         'disabled',
         'disconnected',
+        'intl',
         'isFocused',
         'lang',
         'size',

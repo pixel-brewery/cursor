@@ -22,10 +22,13 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'crosshair',
         'dir',
         'disconnected',
+        'hideDelay',
         'isOpen',
         'lang',
         'mode',
         'model',
+        'showDelay',
+        'snap',
         'themeName',
     ],
     readOnlyProperties: [

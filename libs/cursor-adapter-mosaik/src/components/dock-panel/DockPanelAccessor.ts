@@ -25,8 +25,6 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'items',
         'lang',
         'lastChildFill',
-        'orientation',
-        'reverse',
         'themeName',
     ],
     readOnlyProperties: [

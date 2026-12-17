@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-button',
     properties: [
         'appearance',
+        'changeEffect',
         'changed',
         'connected',
         'controlValue',
@@ -34,6 +35,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'label',
         'lang',
         'orientation',
+        'progress',
+        'progressDisplay',
         'rel',
         'reverse',
         'ripple',

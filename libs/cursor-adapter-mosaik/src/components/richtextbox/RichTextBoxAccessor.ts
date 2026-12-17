@@ -60,7 +60,10 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'suggestions',
         'text',
         'themeName',
+        'toolboxOverflowMode',
+        'toolboxPlacement',
         'value',
+        'valueFormat',
         'variant',
     ],
     readOnlyProperties: [

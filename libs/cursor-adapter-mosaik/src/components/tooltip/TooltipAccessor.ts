@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-tooltip',
     properties: [
         'anchorElement',
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeable',
@@ -48,6 +49,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     ],
     readOnlyProperties: [
         'anchorElement',
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closed',
@@ -77,6 +79,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'open',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
     ],
     events: ['changed', 'closed', 'connected', 'disconnected', 'opened'],
 })

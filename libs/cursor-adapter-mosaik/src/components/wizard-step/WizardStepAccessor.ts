@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-wizard-step',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -39,6 +40,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'value',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'connected',
@@ -59,6 +61,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'on',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'select',
     ],
     events: ['changed', 'connected', 'deselected', 'disconnected', 'selected'],

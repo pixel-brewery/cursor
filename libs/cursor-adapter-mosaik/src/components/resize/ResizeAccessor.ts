@@ -23,6 +23,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disconnected',
         'ghostFactory',
         'hasPointer',
+        'intl',
         'lang',
         'mode',
         'themeName',

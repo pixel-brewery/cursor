@@ -25,6 +25,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'gap',
         'lang',
         'themeName',
+        'virtualized',
     ],
     readOnlyProperties: ['changed', 'connected', 'controlValue', 'disconnected'],
     methods: ['addEventListener', 'adoptStyle', 'emit', 'off', 'on', 'requestUpdate'],

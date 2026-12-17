@@ -24,6 +24,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'lang',
         'orientation',
         'themeName',
+        'virtualized',
     ],
     readOnlyProperties: ['changed', 'connected', 'controlValue', 'disconnected'],
     methods: ['addEventListener', 'adoptStyle', 'emit', 'off', 'on', 'requestUpdate'],

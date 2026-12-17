@@ -104,6 +104,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     events: [
         'autoCompletePopulated',
         'autoCompletePopulating',
+        'change',
         'changed',
         'cleared',
         'connected',

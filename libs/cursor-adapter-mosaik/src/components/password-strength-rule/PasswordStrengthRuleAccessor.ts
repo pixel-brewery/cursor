@@ -22,6 +22,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'disconnected',
         'flags',
         'hint',
+        'intl',
         'label',
         'lang',
         'metIcon',

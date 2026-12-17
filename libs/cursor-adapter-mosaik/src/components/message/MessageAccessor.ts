@@ -15,12 +15,14 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-message',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'appearance',
         'changed',
         'closeable',
         'closed',
         'collapsed',
+        'collapsedLines',
         'connected',
         'content',
         'controlValue',
@@ -36,6 +38,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'header',
         'icon',
         'iconSize',
+        'intl',
         'isExpanded',
         'lang',
         'themeName',
@@ -43,6 +46,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'variant',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closed',
@@ -71,6 +75,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'onSlotChanges',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'toggle',
     ],
     events: [

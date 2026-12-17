@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-tab-item',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closeable',
@@ -39,6 +40,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'value',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'closed',
@@ -58,6 +60,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'on',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'select',
     ],
     events: [

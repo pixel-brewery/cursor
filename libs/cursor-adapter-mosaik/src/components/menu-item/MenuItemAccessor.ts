@@ -35,6 +35,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'label',
         'lang',
         'menuMode',
+        'progress',
         'ripple',
         'size',
         'subLabel',

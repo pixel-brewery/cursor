@@ -15,6 +15,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
 @Accessor({
     tagName: 'mosaik-expandable',
     properties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'collapsed',
@@ -33,6 +34,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'toggled',
     ],
     readOnlyProperties: [
+        'animationPropertyPrefix',
         'animationTarget',
         'changed',
         'collapsed',
@@ -52,6 +54,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'on',
         'play',
         'requestUpdate',
+        'resolveEnterAnimation',
+        'resolveExitAnimation',
         'toggle',
     ],
     events: [

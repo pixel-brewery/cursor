@@ -28,6 +28,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'icon',
         'iconPosition',
         'iconSize',
+        'intl',
         'isOpen',
         'label',
         'lang',

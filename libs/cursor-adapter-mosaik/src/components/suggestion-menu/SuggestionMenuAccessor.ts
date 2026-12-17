@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-suggestion-menu',
     properties: [
         'anchor',
+        'attribution',
         'changed',
         'connected',
         'controlValue',

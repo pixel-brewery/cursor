@@ -55,7 +55,15 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'saturation',
         'value',
     ],
-    methods: ['addEventListener', 'adoptStyle', 'emit', 'off', 'on', 'requestUpdate'],
+    methods: [
+        'addEventListener',
+        'adoptStyle',
+        'emit',
+        'focus',
+        'off',
+        'on',
+        'requestUpdate',
+    ],
     events: [
         'changed',
         'colorChanged',

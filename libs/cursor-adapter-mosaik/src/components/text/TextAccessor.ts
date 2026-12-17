@@ -16,6 +16,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
     tagName: 'mosaik-text',
     properties: [
         'alignment',
+        'changeEffect',
         'changed',
         'connected',
         'controlValue',

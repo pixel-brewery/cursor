@@ -23,6 +23,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'dir',
         'disconnected',
         'gutterSize',
+        'intl',
         'lang',
         'rowHeight',
         'themeName',

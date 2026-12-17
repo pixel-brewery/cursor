@@ -23,6 +23,7 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'controlValue',
         'dir',
         'disconnected',
+        'formatter',
         'lang',
         'position',
         'themeName',

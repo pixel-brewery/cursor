@@ -25,6 +25,8 @@ import { ElementAccessor } from '../../cdk/accessors/ElementAccessor.js';
         'groups',
         'hasIndicator',
         'horizontalContentAlignment',
+        'indicatorGlide',
+        'indicatorShape',
         'items',
         'lang',
         'placement',
