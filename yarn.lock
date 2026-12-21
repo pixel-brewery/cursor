@@ -18,15 +18,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ai-sdk/openai-compatible@npm:3.0.104":
-  version: 3.0.104
-  resolution: "@ai-sdk/openai-compatible@npm:3.0.104"
+"@ai-sdk/openai-compatible@npm:3.0.109":
+  version: 3.0.109
+  resolution: "@ai-sdk/openai-compatible@npm:3.0.109"
   dependencies:
-    "@ai-sdk/provider": "npm:4.0.40"
-    "@ai-sdk/provider-utils": "npm:5.0.91"
+    "@ai-sdk/provider": "npm:4.0.43"
+    "@ai-sdk/provider-utils": "npm:5.0.96"
   peerDependencies:
     zod: ^3.25.76 || ^4.1.8
-  checksum: 10c0/c19d4c13c781c7d5aea8301bcd000c8a9e836d5d4d1598c4ea79222552fcfe7e3234a6fbf20c06ca6bde9115bada8cf28f91592c72f62bf61b7f116633fecd70
+  checksum: 10c0/5e35cb6d3bd7ae0458010ce91351751ba338db0027f632708ce714846b988f09b10602f50e41c57b846bef4c89ab7d339b5cf0503337a218d4ba149a2ee8b775
   languageName: node
   linkType: hard
 
@@ -44,12 +44,35 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@ai-sdk/provider-utils@npm:5.0.96":
+  version: 5.0.96
+  resolution: "@ai-sdk/provider-utils@npm:5.0.96"
+  dependencies:
+    "@ai-sdk/provider": "npm:4.0.43"
+    "@standard-schema/spec": "npm:^1.1.0"
+    "@workflow/serde": "npm:4.1.0"
+    eventsource-parser: "npm:^3.1.1"
+  peerDependencies:
+    zod: ^3.25.76 || ^4.1.8
+  checksum: 10c0/9ea49ffbc9d27da6feee086ea6d3c62b6d82a9988f526a5bd1412fad85a39a8dd98f245418bce83e042b8f69e106aee2fb007a35f54c7e847b4970d035961e4d
+  languageName: node
+  linkType: hard
+
 "@ai-sdk/provider@npm:4.0.40":
   version: 4.0.40
   resolution: "@ai-sdk/provider@npm:4.0.40"
   dependencies:
     json-schema: "npm:^0.4.0"
   checksum: 10c0/53aabead73f6eb03752550c46084d8097cdc1a43022bb3d6836713a01d3afaadcab80287e236ea31ae208c2b6c7b1e2212784a5f112faf1d9f6d1cb493c6d9c5
+  languageName: node
+  linkType: hard
+
+"@ai-sdk/provider@npm:4.0.43":
+  version: 4.0.43
+  resolution: "@ai-sdk/provider@npm:4.0.43"
+  dependencies:
+    json-schema: "npm:^0.4.0"
+  checksum: 10c0/b226f5ed8b062b5fd993c8a8053fe2b0e343747deb6269012fe100e79bcdf24300bc426afb2e05c014a7c750abfc3382c3e2aa53d16baaae51e8bd1b33cd6e67
   languageName: node
   linkType: hard
 
@@ -894,7 +917,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/cursor-reference@workspace:apps/reference"
   dependencies:
-    "@ai-sdk/openai-compatible": "npm:3.0.104"
+    "@ai-sdk/openai-compatible": "npm:3.0.109"
     "@floating-ui/dom": "npm:1.8.0"
     "@fontsource-variable/inter": "npm:5.3.2"
     "@lit-labs/virtualizer": "npm:2.1.1"
