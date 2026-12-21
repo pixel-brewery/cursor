@@ -30,7 +30,7 @@
     "devDependencies": {
         "@pixel-brewery/mosaik-mcp": "0.1.261",
         "@playwright/test": "1.66.1",
-        "@types/node": "26.6.11",
+        "@types/node": "26.6.12",
         "nx": "24.0.5",
         "playwright": "1.66.1",
         "typescript": "6.0.3",
