@@ -28,7 +28,7 @@
         "test:adapters": "nx run framework-adapters:e2e"
     },
     "devDependencies": {
-        "@pixel-brewery/mosaik-mcp": "0.1.261",
+        "@pixel-brewery/mosaik-mcp": "0.1.274",
         "@playwright/test": "1.66.1",
         "@types/node": "26.6.12",
         "nx": "24.0.5",
